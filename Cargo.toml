@@ -1,0 +1,20 @@
+[package]
+name = "waveterm-desktop"
+version = "2.0.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+fontdue = "0.9"
+png = "0.17"
+rand = "0.8"
+reqwest = {version="0.12",default-features=false,features=["blocking","json","rustls-tls"]}
+sdl2 = "0.37"
+serde_json = "1"
+sha2 = "0.10"
+symphonia = {version="0.5", default-features=false, features=["mp3"]}
+url = "2"
+chrono = {version="0.4", default-features=false, features=["clock"]}
+
+[profile.release]
+strip=true

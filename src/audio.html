@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>WaveTerm audio</title>
+<style>
+body{color:#e0e0e0;background:#060606 repeating-linear-gradient(#0000 0 3px,#0003 3px 4px);font:17px/1.6 monospace;display:grid;place-items:center;min-height:95vh}
+main{border:1px dashed #6b6b6b;padding:2rem;width:min(35em,75vw)}h1{color:#ffffff;font-size:24px}
+button{color:#060606;background:#eeeeee;padding:.6rem 1rem;border:0;cursor:pointer;font:bold 17px monospace}
+button:disabled{opacity:.5}small{color:#bcbcbc}#status{min-height:3em}
+</style><main><h1>WAVETERM <span style="color:#ffb74b">/</span> Spotify audio</h1>
+<p id="status" role="status">Connecting to the desktop player...</p>
+<button id="start" disabled>[ Enable audio ]</button>
+<p>Keep this tab open for audio. You can minimize Firefox and control playback from the WaveTerm desktop window.</p>
+<small>Spotify Premium and protected media playback are required.</small></main>
+<script src="/audio.js"></script></html>
